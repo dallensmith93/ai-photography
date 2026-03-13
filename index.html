@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Photography Booking Manager</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="hero">
+        <div class="hero-panel">
+          <p class="eyebrow">AI Operations Console</p>
+          <h1>Photography bookings, priced and assigned automatically.</h1>
+          <p>
+            ManagerAgent coordinates BookingAgent, TravelAgent, and PricingAgent
+            to accept or reject bookings, assign photographers, and adjust final
+            pricing based on travel distance.
+          </p>
+          <div class="hero-grid">
+            <article class="summary-card">
+              <p class="eyebrow">Accepted</p>
+              <strong data-summary="accepted">0</strong>
+            </article>
+            <article class="summary-card">
+              <p class="eyebrow">Rejected</p>
+              <strong data-summary="rejected">0</strong>
+            </article>
+            <article class="summary-card">
+              <p class="eyebrow">Quoted Revenue</p>
+              <strong data-summary="revenue">$0</strong>
+            </article>
+          </div>
+        </div>
+        <aside class="aside-panel">
+          <section class="form-panel">
+            <p class="eyebrow">New Booking</p>
+            <h2 class="section-title">Simulate a request</h2>
+            <form data-booking-form>
+              <label>
+                Client name
+                <input name="clientName" type="text" placeholder="Client or event" required />
+              </label>
+              <div class="row">
+                <label>
+                  Event type
+                  <select name="eventType">
+                    <option value="wedding">Wedding</option>
+                    <option value="portrait">Portrait</option>
+                    <option value="brand">Brand</option>
+                    <option value="event">Event</option>
+                  </select>
+                </label>
+                <label>
+                  Priority
+                  <select name="priority">
+                    <option value="standard">Standard</option>
+                    <option value="rush">Rush</option>
+                  </select>
+                </label>
+              </div>
+              <div class="row">
+                <label>
+                  Event date
+                  <input name="eventDate" type="date" required />
+                </label>
+                <label>
+                  Requested hours
+                  <input name="requestedHours" type="number" min="1" max="12" value="4" required />
+                </label>
+              </div>
+              <label>
+                City
+                <input name="city" type="text" placeholder="Denver" required />
+              </label>
+              <div class="row">
+                <label>
+                  Latitude
+                  <input name="lat" type="number" step="0.0001" value="39.7392" required />
+                </label>
+                <label>
+                  Longitude
+                  <input name="lng" type="number" step="0.0001" value="-104.9903" required />
+                </label>
+              </div>
+              <button type="submit">Evaluate booking</button>
+            </form>
+          </section>
+        </aside>
+      </section>
+
+      <section class="grid">
+        <section>
+          <h2 class="section-title">Booking decisions</h2>
+          <div class="booking-list" data-bookings></div>
+        </section>
+        <section>
+          <h2 class="section-title">Photographer roster</h2>
+          <div class="photographer-list" data-photographers></div>
+        </section>
+      </section>
+    </main>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

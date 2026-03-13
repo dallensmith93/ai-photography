@@ -1,0 +1,73 @@
+export const fallbackPhotographers = [
+  {
+    id: "pho-001",
+    name: "Maya Brooks",
+    specialties: ["wedding", "event"],
+    rating: 4.9,
+    homeBase: { city: "Denver", lat: 39.7392, lng: -104.9903 },
+    unavailableDates: ["2026-04-04", "2026-05-15"],
+  },
+  {
+    id: "pho-002",
+    name: "Ethan Cole",
+    specialties: ["portrait", "brand"],
+    rating: 4.7,
+    homeBase: { city: "Boulder", lat: 40.01499, lng: -105.27055 },
+    unavailableDates: ["2026-04-11"],
+  },
+  {
+    id: "pho-003",
+    name: "Sofia Ramirez",
+    specialties: ["brand", "event", "wedding"],
+    rating: 4.8,
+    homeBase: { city: "Colorado Springs", lat: 38.8339, lng: -104.8214 },
+    unavailableDates: ["2026-04-20"],
+  },
+  {
+    id: "pho-004",
+    name: "Liam Turner",
+    specialties: ["portrait", "event"],
+    rating: 4.6,
+    homeBase: { city: "Fort Collins", lat: 40.5853, lng: -105.0844 },
+    unavailableDates: ["2026-05-10"],
+  },
+];
+
+export const fallbackBookings = [
+  {
+    id: "req-1001",
+    clientName: "Avery & Jordan",
+    eventType: "wedding",
+    eventDate: "2026-04-18",
+    priority: "standard",
+    requestedHours: 8,
+    location: { city: "Denver", lat: 39.7392, lng: -104.9903 },
+  },
+  {
+    id: "req-1002",
+    clientName: "Peak Trail Outfitters",
+    eventType: "brand",
+    eventDate: "2026-04-11",
+    priority: "rush",
+    requestedHours: 4,
+    location: { city: "Breckenridge", lat: 39.4817, lng: -106.0384 },
+  },
+  {
+    id: "req-1003",
+    clientName: "Nina Patel",
+    eventType: "portrait",
+    eventDate: "2026-03-14",
+    priority: "standard",
+    requestedHours: 2,
+    location: { city: "Boulder", lat: 40.01499, lng: -105.27055 },
+  },
+  {
+    id: "req-1004",
+    clientName: "Summit Tech Meetup",
+    eventType: "event",
+    eventDate: "2026-05-10",
+    priority: "standard",
+    requestedHours: 5,
+    location: { city: "Aspen", lat: 39.1911, lng: -106.8175 },
+  },
+];
